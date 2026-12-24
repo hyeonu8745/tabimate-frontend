@@ -1,0 +1,102 @@
+.food-budget {margin:16px 20px;padding:17px 19px;border:1px solid #dbe7f5;border-radius:14px;background:linear-gradient(130deg,#f5f9ff,#fff);color:#193956;font-size:12px;}
+.food-budget-head {display:flex;gap:10px;justify-content:space-between;align-items:center;flex-wrap:wrap;}.food-budget-head small {font-size:9px;letter-spacing:1.1px;color:#647e9a;}.food-budget h3 {margin:5px 0 0;font-size:17px;line-height:1.5;}.food-budget h3 span {font-size:12px;font-weight:400;}
+.food-verdict {border-radius:20px;padding:5px 9px;background:#edf1f6;color:#607287;font-size:11px;}.verdict-within {color:#167366;background:#e4f5ef;}.verdict-maybe_over {color:#966313;background:#fff3de;}.verdict-over {color:#a94440;background:#fff0ed;}
+.food-budget .food-budget-note,.food-budget-note {font-size:11px;line-height:1.6;color:#718098;margin:7px 0;}.food-budget-unknown {color:#8b622d;line-height:1.6;}.exchange-rate {font-size:11px;color:#49688e;line-height:1.7;}.exchange-rate small {display:block;color:#7c899d;font-size:10px;}
+.food-budget-days {border-top:1px solid #e0e8f2;margin-top:12px;padding-top:10px;}.food-budget-days summary {cursor:pointer;line-height:1.8;}.food-budget-days details {margin-top:8px;padding:8px 0;border-top:1px solid #e2eaf3;}.food-budget-days summary b {display:block;margin-left:15px;}.food-budget-days small {font-weight:400;color:#7b8b9d;}.food-budget-days ul {padding:0;list-style:none;}.food-budget-days li {display:flex;justify-content:space-between;gap:12px;padding:7px 0;flex-wrap:wrap;}.food-budget-days li b {font-weight:400;}
+.excluded-restaurants {display:flex;flex-direction:column;min-height:0;background:white;}.excluded-restaurants header {display:flex;justify-content:space-between;gap:16px;padding:23px;border-bottom:1px solid #e2ebf4;}.excluded-restaurants h2 {font-size:21px;margin:6px 0;}.excluded-restaurants header p {font-size:12px;color:#75859b;}.excluded-restaurants header small {font-size:9px;letter-spacing:1px;color:#78889b;}.excluded-restaurants .body {overflow:auto;padding:20px;}.excluded-restaurants ul {list-style:none;padding:0;}.excluded-restaurants li {display:flex;align-items:center;gap:12px;padding:15px 0;border-bottom:1px solid #e2eaf4;}.excluded-restaurants li img {width:48px;height:48px;object-fit:contain;}.excluded-restaurants li div {flex:1;min-width:0;}.excluded-restaurants h3 {font-size:14px;margin:0 0 4px;}.excluded-restaurants li small,.excluded-restaurants li p {font-size:11px;color:#718097;}.excluded-restaurants button,.food-budget button {padding:8px 12px;border:1px solid #cbdcf0;border-radius:8px;color:#1c4e80;background:white;font-size:12px;}
+.generation-indeterminate i {animation:generating-sweep 1.6s ease-in-out infinite;width:30%;}.generation-indeterminate {overflow:hidden;}@keyframes generating-sweep {0%{transform:translateX(-100%);}100%{transform:translateX(335%);}}
+.poster-page {max-width:1160px;margin:auto;padding:34px 24px 60px;color:#173651;}.poster-page header {display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;}.poster-page h1 {margin:9px 0 6px;font-size:27px;}.poster-page header small {letter-spacing:1px;color:#7087a0;}.poster-controls {display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:22px 0;}.poster-page button,.poster-page .poster-back {border:1px solid #cbdcf0;border-radius:9px;background:white;color:#1a4d80;padding:10px 15px;font-size:13px;}.poster-page .poster-create {background:#163e62;color:white;border:0;}.poster-page button:disabled {opacity:.55;cursor:default;}.poster-remaining {font-size:12px;color:#617c94;}.poster-notice {padding:14px 17px;border-radius:10px;background:#f0f6fd;font-size:12px;line-height:1.8;}.poster-stale {background:#fff5e5;color:#855c29;}.poster-error {color:#a5403b;}.poster-pages {display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;margin:24px 0;}.poster-sheet {margin:0;padding:16px;border:1px solid #dce6ef;border-radius:13px;background:white;}.poster-sheet img {display:block;width:100%;max-height:600px;object-fit:contain;background:#f4f7fa;}.poster-sheet figcaption {display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px;font-size:12px;}.poster-placeholder {display:grid;place-content:center;min-height:260px;background:#f4f7fb;border-radius:9px;color:#72869d;font-size:13px;}.poster-sheet .poster-image-error {min-height:150px;}.poster-archive-links {list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;}.poster-archive-links li {border:1px solid #dce6ef;border-radius:12px;padding:18px;background:white;}.poster-archive-links small {display:block;margin:8px 0;color:#748399;}
+@media(max-width:700px){.food-budget{margin:12px;padding:14px;}.food-budget h3{font-size:15px;}.poster-page{padding:24px 14px;}.poster-pages{grid-template-columns:1fr;}}
+
+.planner-v2 .actions .planner-ready-compact{display:flex;align-items:center;gap:7px;flex:none;}
+.planner-ready-compact>span{font-size:10px;line-height:1.4;color:#476b89;white-space:nowrap;}
+.planner-v2 .actions .planner-ready-compact>button{display:inline-flex;align-items:center;justify-content:center;padding:7px 12px;min-height:32px;white-space:nowrap;border:1px solid #153958;border-radius:8px;background:#153958;color:#fff;font-size:11px;font-weight:600;}
+.planner-v2 .actions .planner-ready-compact>button:hover:not(:disabled){background:#244e70;border-color:#244e70;}
+.planner-ready-compact>button:focus-visible{outline:2px solid #3287d8;outline-offset:3px;}
+.planner-ready-compact>button:disabled{opacity:.5;cursor:default;}
+@media(max-width:600px){.planner-ready-compact>span{display:none;}}
+
+.manual-tools,.place-summary {margin:10px 16px;padding:10px 12px;background:#fffaf2;border:1px solid #ded5c9;border-radius:9px;color:#253c48}
+.manual-tools {display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:12px}
+.timeline-stop-surface>.manual-tools {grid-column:1/-1;margin:0}
+.manual-tools input {width:5em}
+.manual-tools button {font:inherit;padding:5px 8px;border:1px solid #cbbfab;border-radius:5px;background:#fff;color:inherit}
+
+
+.google-map-canvas .map-facilities {box-sizing:border-box;max-width:100%;min-height:0;pointer-events:auto;overflow:auto;background:#fffdf9f7;border:1px solid #d5ccbc;border-radius:10px;padding:7px;box-shadow:0 2px 8px #182c361a;color:#233c49;font-size:12px}
+.facility-types {display:flex;gap:5px;overflow-x:auto;padding:2px}
+.map-facilities button,.map-facilities select {font:inherit;border:1px solid #d4c9b8;background:white;border-radius:6px;color:inherit;padding:5px 7px}
+.facility-types button {flex:none}
+.facility-types button[aria-pressed=true] {color:white;background:#284953}
+.facility-map-pin {
+  position:absolute; transform:translate(-50%,calc(-100% - 5px)); pointer-events:none;
+  padding:4px 8px; background:#254a49; color:white; border:1px solid white;
+  border-radius:7px; box-shadow:0 1px 4px #172b3360; white-space:nowrap; font:600 12px/1.4 system-ui,sans-serif;
+}
+.facility-map-pin::after {
+  content:""; position:absolute; left:50%; bottom:-5px; width:8px; height:8px;
+  background:#254a49; border-right:1px solid white; border-bottom:1px solid white;
+  transform:translateX(-50%) rotate(45deg);
+}
+
+.timeline-scroll .day-tools {margin:10px 0;padding:12px 14px;background:#fcfaf5;border:1px solid #ded7ca;border-radius:9px;color:#30434b}
+.day-tools .day-window {display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;margin-right:auto;color:#52625e}
+.day-window b {color:#263e46;font-variant-numeric:tabular-nums}
+.day-tools button {min-height:32px;border-radius:6px}
+.day-tools .day-optimize {background:#294b50;border-color:#294b50;color:white}
+
+.planner-v2 .custom-stop-meta {display:inline-flex;align-items:center;flex-wrap:wrap;gap:8px}
+.planner-v2 .custom-stop-badge {padding:3px 7px;background:#edeae1;border-radius:5px;color:#505b51;font-size:11px;line-height:1.5}
+.planner-v2 a.place-map-action {display:inline-flex;align-items:center;padding:4px 9px;border:1px solid #cbc4b7;border-radius:7px;background:#fffdf8;color:#2f5356;text-decoration:none;font-size:12px;font-weight:600;line-height:1.5}
+.planner-v2 a.place-map-action:hover {background:#eff2eb;border-color:#8c9e94}
+.planner-v2 a.place-map-action:focus-visible {outline:2px solid #98613b;outline-offset:2px}
+.planner-v2 .place-summary > .place-map-action {margin:6px 0}
+
+.planner-v2 .place-summary {margin:0;padding:clamp(12px,2vw,22px);background:#fbf9f4;container-type:inline-size;min-width:0}
+.place-overview-meta,.place-overview-rating,.place-summary-actions,.review-menus ul {display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.place-overview-meta {margin-block:8px}
+.place-overview-meta span,.review-menus li {background:#eeeae0;color:#415250;border-radius:6px;padding:4px 8px;font-size:12px}
+.place-overview-rating {margin:10px 0;font-size:13px;color:#4d5f64}
+.place-overview-rating strong {font-size:18px;color:#76502e}
+.meal-visit-facts,.review-menus {margin:12px 0;padding:15px 16px;border:1px solid #ddd7cb;border-radius:10px;background:#fffdf9;color:#283e48}
+.meal-visit-facts h3,.review-menus h4 {font-size:15px;margin:0 0 8px}
+.meal-visit-facts dl,.review-menus ul {margin:0;padding:0;list-style:none}
+.meal-visit-facts dl > div {display:grid;grid-template-columns:5.4em minmax(0,1fr);gap:12px;padding:8px 0;font-size:13px;line-height:1.65}
+.meal-visit-facts dl > div + div {border-top:1px solid #e8e3d9}
+.meal-visit-facts dt {color:#586562}.meal-visit-facts dd {margin:0;overflow-wrap:anywhere;white-space:pre-line}
+.place-summary-actions {margin:12px 0 16px}
+.place-summary-actions button,.planner-v2 .place-summary-actions .place-map-action {padding:6px 10px;color:#34534e;background:#fffdf9;border:1px solid #ccc3b3;border-radius:7px;font-weight:600;font-family:inherit;font-size:12px;line-height:1.5}
+.place-summary-actions button:disabled {opacity:.55}
+.planner-v2 .place-summary .detail-information-grid > :only-child {grid-column:1/-1}
+.place-summary .review-menus {margin:0}
+@container (max-width:720px) {
+  .planner-v2 .place-summary .detail-information-grid {grid-template-columns:minmax(0,1fr)}
+}
+
+.place-review-layout {display:grid;align-items:start;gap:16px;margin-block:16px}
+.place-review-layout > :empty {display:none}
+.place-review-column {display:grid;gap:12px;min-width:0}
+.planner-v2 .place-review-column > :is(.review-insights,.google-place-reviews) {margin:0}
+.planner-v2 .place-summary .google-review-grid {grid-template-columns:minmax(0,1fr)}
+@container (min-width:620px) {
+  .place-review-layout:has(> div:first-child:not(:empty)) {grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+}
+
+.place-summary-top {display:grid;align-items:start;gap:16px;grid-template-columns:minmax(0,1fr)}
+.place-summary-media {min-width:0}
+.place-summary-media:has(> .requested-place-photo:only-child:empty) {display:none}
+.place-summary-media figure {margin:0}
+.planner-v2 .place-summary-media .google-photo-gallery {display:grid;grid-template-columns:minmax(0,1fr);max-width:100%}
+.planner-v2 .place-summary-media .google-photo-gallery nav {grid-column:1;display:flex;flex-wrap:wrap;justify-content:space-between}
+@container (min-width:480px) {
+  .place-summary-top:has(.place-summary-media > :not(.requested-place-photo), .requested-place-photo:not(:empty)) {
+    grid-template-columns:minmax(0,1fr) minmax(0,.95fr);
+  }
+}
+
+.google-map-canvas .map-facilities:empty {display:none}
+.facility-origin {display:flex;align-items:center;flex-wrap:wrap;gap:4px}
+.facility-origin b {margin-inline:3px}
+.facility-origin button {max-width:100%;overflow-wrap:anywhere}
+.facility-origin button[aria-pressed=true] {background:#284953;color:white}
+.facility-center-name {display:block;padding:4px 3px;color:#53625d;overflow-wrap:anywhere}
