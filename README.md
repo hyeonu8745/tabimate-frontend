@@ -2,6 +2,8 @@
 
 > AI와 대화하며 만드는 일본 여행 일정 서비스 TabiMate의 화면입니다. 서버가 계산한 일정을 지도와 시간표로 보여 주고, 채팅으로 고친 결과를 바로 다시 그립니다.
 
+**포트폴리오 PDF:** [TabiMate 포트폴리오 보기](https://drive.google.com/file/d/1ICQvd5RABT2MeNAZZIbuUAfALq5QmhuA/view?usp=sharing) (백엔드·프론트 전체, 16장)
+
 ![플래너 화면](docs/images/planner.jpg)
 
 - 백엔드: [hyeonu8745/tabimate-backend](https://github.com/hyeonu8745/tabimate-backend)
